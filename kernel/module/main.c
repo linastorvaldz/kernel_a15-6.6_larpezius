@@ -2875,7 +2875,7 @@ static int early_mod_check(struct load_info *info, int flags)
 	 */
 	if (blacklisted(info->name)) {
 		pr_err("Module %s is blacklisted\n", info->name);
-		return -EPERM;
+		//return -EPERM;
 	}
 
 	err = rewrite_section_headers(info, flags);

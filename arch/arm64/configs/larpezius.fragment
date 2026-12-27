@@ -26,5 +26,6 @@ CONFIG_WQ_POWER_EFFICIENT_DEFAULT=y
 CONFIG_LTO_CLANG_THIN=y
 CONFIG_TCP_CONG_BBR3=y
 # CONFIG_WERROR is not set
-# needed by usb arsenal
 CONFIG_USB_CONFIGFS_RNDIS=y
+CONFIG_CPU_IDLE_GOV_AEGIS=y
+CONFIG_CMDLINE="console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan.stacktrace=off kvm-arm.mode=protected cpuidle.governor=aegis bootconfig ioremap_guard"

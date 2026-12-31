@@ -29,3 +29,6 @@ CONFIG_TCP_CONG_BBR3=y
 CONFIG_USB_CONFIGFS_RNDIS=y
 CONFIG_CPU_IDLE_GOV_AEGIS=y
 CONFIG_CMDLINE="console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan.stacktrace=off kvm-arm.mode=protected cpuidle.governor=aegis bootconfig ioremap_guard"
+# RCU callback batching and offload to reduce idle wakeups.
+CONFIG_RCU_NOCB_CPU_DEFAULT_ALL=y
+# CONFIG_RCU_LAZY_DEFAULT_OFF is not set

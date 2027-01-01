@@ -28,4 +28,4 @@ CONFIG_TCP_CONG_BBR3=y
 # CONFIG_WERROR is not set
 CONFIG_USB_CONFIGFS_RNDIS=y
 CONFIG_CPU_IDLE_GOV_AEGIS=y
-CONFIG_CMDLINE="console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan.stacktrace=off kvm-arm.mode=protected cpuidle.governor=aegis bootconfig ioremap_guard"
+CONFIG_CMDLINE="console=ttynull stack_depot_disable=on cgroup_disable=pressure kasan=off kvm-arm.mode=protected cpuidle.governor=aegis schedstats=disable bootconfig ioremap_guard"

@@ -32,3 +32,4 @@ CONFIG_CMDLINE="console=ttynull stack_depot_disable=on cgroup_disable=pressure k
 # CONFIG_UAPI_HEADER_TEST is not set
 CONFIG_NETFILTER_XT_TARGET_HMARK=y
 CONFIG_IP_NF_TARGET_TTL=y
+CONFIG_KFENCE_SAMPLE_INTERVAL=0
